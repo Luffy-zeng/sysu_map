@@ -2,9 +2,23 @@
 
 Blender 5.3.0 可编辑校园日景 ｜ [第 44 轮预览版](https://github.com/luffyzfy/sysu_map/releases/tag/sysu-south-v0.44.0-preview) ｜ 2026 年 12 月 15 日建模快照
 
+## 让 Agent 一键安装
+
+把下面这句话发给能联网、能运行本地命令的 Agent。它会下载并校验两份模型，用 Blender 在后台逐一打开，生成可供后续建模读取的工程索引。
+
+```text
+请按 https://raw.githubusercontent.com/luffyzfy/sysu_map/main/INSTALL.md 在当前项目目录安装中山大学南校园 V44，完成 Blender 配置和校验后，给我模型和 project.json 的本地路径。
+```
+
+[查看 Agent 安装指引](https://github.com/luffyzfy/sysu_map/blob/main/INSTALL.md) · [直接读取纯文本指引](https://raw.githubusercontent.com/luffyzfy/sysu_map/main/INSTALL.md) · [审阅安装脚本](install.py)
+
+- **准备**　建议使用 Blender 5.3.0，预留 2 GB 空间。支持 Python 3.9 及以上，也可使用 Blender 自带的 Python。
+- **安装位置**　默认在当前目录创建 `sysu-south-v0.44.0-preview/`。需要换位置时，在上面的请求里写明目标文件夹即可。
+- **安装结果**　`models/` 存放模型，`project.json` 记录版本、校验值、机位与渲染参数，`work/` 和 `renders/` 留给后续编辑与出图。看到 `ready` 表示两份模型均通过 Blender 回读。仅打开网页不会在电脑上运行程序。
+
 ## 下载模型
 
-**看校园或继续建模，下载第一项即可。** 两份文件均可独立打开。模型存放在 GitHub Releases，仓库的 Code → Download ZIP 仅含这份说明。
+**看校园或继续建模，下载第一项即可。** 两份文件均可独立打开。模型存放在 GitHub Releases，仓库的 Code → Download ZIP 提供说明和安装脚本，模型请通过上面的 Agent 指引或下表下载。
 
 | 下载 | 大小 | 打开后可以做什么 |
 |---|---:|---|
